@@ -1,0 +1,9 @@
+{
+  "parent": "antlers:custom/bloody_pig",
+  "textures": {
+    "all": "antlers:blocks/bloody_pig",
+    "particle": "antlers:blocks/bloody_pig",
+    "1": "antlers:blocks/bloody_pig"
+  },
+  "render_type": "translucent"
+}

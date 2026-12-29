@@ -1,0 +1,14 @@
+entity.antlers.wendigo.name=Вендиго
+entity.antlers.wendigo_flute.name=Вендиго
+entity.antlers.wendigomad.name=Вендиго
+entity.antlers.tomahawk.name=Томагавк
+tile.antlers.bloody_cow.name=Труп коровы
+tile.antlers.bloody_fox.name=Труп лисы
+tile.antlers.bloody_pig.name=Труп свиньи
+tile.antlers.sheep_corpse.name=Труп овцы
+item.antlers.tomahawkitem.name=Томагавк
+item.antlers.jerkey.name=Вяленое мясо
+effect.antlers.scarred=Изранен
+advancements.jerkeyadvance.title=Вяленое мясо?
+advancements.jerkeyadvance.descr=На потом...
+subtitles.fly=Жужжат мухи

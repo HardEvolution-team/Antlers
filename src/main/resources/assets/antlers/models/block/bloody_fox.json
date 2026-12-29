@@ -1,0 +1,9 @@
+{
+  "parent": "antlers:custom/bloody_fox",
+  "textures": {
+    "all": "antlers:blocks/bloody_fox",
+    "particle": "antlers:blocks/bloody_fox",
+    "1": "antlers:blocks/bloody_fox"
+  },
+  "render_type": "translucent"
+}

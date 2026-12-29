@@ -1,0 +1,11 @@
+{
+  "display": {
+    "icon": {"item": "minecraft:fish", "data": 3},
+    "title": {"translate": "advancements.jerkeyadvance.title"},
+    "description": {"translate": "advancements.jerkeyadvance.descr"},
+    "frame": "task", "show_toast": true, "announce_to_chat": true, "hidden": false
+  },
+  "criteria": {"jerkeyadvance": {"trigger": "minecraft:impossible"}},
+  "rewards": {"experience": 4},
+  "parent": "minecraft:adventure/kill_a_mob"
+}

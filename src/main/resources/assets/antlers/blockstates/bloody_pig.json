@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "antlers:bloody_pig"
+    },
+    "facing=east": {
+      "model": "antlers:bloody_pig",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "antlers:bloody_pig",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "antlers:bloody_pig",
+      "y": 270
+    }
+  }
+}

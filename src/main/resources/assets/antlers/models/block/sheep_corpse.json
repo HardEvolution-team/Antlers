@@ -1,0 +1,9 @@
+{
+  "parent": "antlers:custom/bloody_sheep",
+  "textures": {
+    "all": "antlers:blocks/bloody_sheep",
+    "particle": "antlers:blocks/bloody_sheep",
+    "2": "antlers:blocks/bloody_sheep"
+  },
+  "render_type": "translucent"
+}

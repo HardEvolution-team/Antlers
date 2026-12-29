@@ -1,0 +1,250 @@
+{
+  "wendigo_howls": {
+    "sounds": [
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo5",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo7",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo3",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo4",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo2",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo1",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo16",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo15",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo14",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo13",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo11",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo10",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo6",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo8",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo9",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy_2",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy_3",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy_4",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy_5",
+        "stream": false
+      },
+      {
+        "name": "antlers:test_one_minute_of_silence_id_0917_bsb_-_copy_6",
+        "stream": false
+      }
+    ]
+  },
+  "wendigo_calls_out": {
+    "sounds": [
+      {
+        "name": "antlers:wendigo5",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo7",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo3",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo4",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo2",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo1",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo16",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo15",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo14",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo13",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo11",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo10",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo6",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo8",
+        "stream": false
+      },
+      {
+        "name": "antlers:wendigo9",
+        "stream": false
+      }
+    ]
+  },
+  "i_see_you": {
+    "sounds": [
+      {
+        "name": "antlers:my_new_record4",
+        "stream": false
+      }
+    ]
+  },
+  "slash_wendigo": {
+    "sounds": [
+      {
+        "name": "antlers:bloody-blade-103593",
+        "stream": false
+      }
+    ]
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "antlers:fast-heartbeat-151928",
+        "stream": false
+      }
+    ]
+  },
+  "fly_buzzing": {
+    "sounds": [
+      {
+        "name": "antlers:flies",
+        "stream": false
+      }
+    ]
+  },
+  "tomahawk_throw": {
+    "sounds": [
+      {
+        "name": "antlers:swing-whoosh-5-198498",
+        "stream": false
+      },
+      {
+        "name": "antlers:swing-whoosh-12-198505",
+        "stream": false
+      },
+      {
+        "name": "antlers:swing-whoosh-4-198496",
+        "stream": false
+      },
+      {
+        "name": "antlers:swing-whoosh-11-198503",
+        "stream": false
+      },
+      {
+        "name": "antlers:swing-whoosh-9-198502",
+        "stream": false
+      }
+    ]
+  },
+  "tomahawk_flies": {
+    "sounds": [
+      {
+        "name": "antlers:rotate-movement-whoosh-3-185337",
+        "stream": false
+      },
+      {
+        "name": "antlers:rotate-movement-whoosh-1-185335",
+        "stream": false
+      },
+      {
+        "name": "antlers:rotate-movement-whoosh-2-185336",
+        "stream": false
+      }
+    ]
+  },
+  "wendigo_scream": {
+    "sounds": [
+      {
+        "name": "antlers:my-new-record",
+        "stream": false
+      }
+    ]
+  },
+  "flute": {
+    "sounds": [
+      {
+        "name": "antlers:flute_edit_1_export_1",
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+entity.antlers.wendigo.name=Wendigo
+entity.antlers.wendigo_flute.name=Wendigo
+entity.antlers.wendigomad.name=Wendigo
+entity.antlers.tomahawk.name=Tomahawk
+tile.antlers.bloody_cow.name=Cow Corpse
+tile.antlers.bloody_fox.name=Fox Corpse
+tile.antlers.bloody_pig.name=Pig Corpse
+tile.antlers.sheep_corpse.name=Sheep Corpse
+item.antlers.tomahawkitem.name=Tomahawk
+item.antlers.jerkey.name=Jerky
+effect.antlers.scarred=Scarred
+advancements.jerkeyadvance.title=Jerky?
+advancements.jerkeyadvance.descr=For Later...
+subtitles.fly=flies buzz
